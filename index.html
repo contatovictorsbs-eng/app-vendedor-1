@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover, maximum-scale=1">
+<meta name="theme-color" content="#174D2F">
+<title>SBS Green Seeds · Portal do Vendedor</title>
+<meta name="description" content="Portal mobile da força de vendas SBS Green Seeds.">
+
+<!-- PWA -->
+<link rel="manifest" href="manifest.webmanifest">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="Portal SBS">
+<link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
+<link rel="icon" type="image/png" sizes="32x32" href="icons/favicon-32.png">
+<link rel="icon" type="image/svg+xml" href="icons/icon-192.png">
+
+<!-- self-hosted font + styles (offline-first) -->
+<link rel="stylesheet" href="assets/css/fonts.css">
+<link rel="stylesheet" href="assets/css/styles.css">
+</head>
+<body>
+  <div class="device" id="device" data-home="grid" data-screen-label="SBS Portal do Vendedor">
+
+    <!-- status bar -->
+    <div class="statusbar">
+      <span id="sb-time">08:12</span>
+      <span class="sb-icons"><i data-lucide="signal"></i><i data-lucide="wifi"></i><i data-lucide="battery-full"></i></span>
+    </div>
+
+    <!-- app bar -->
+    <header class="appbar">
+      <button class="iconbtn" id="ab-back" aria-label="Voltar" style="display:none"><i data-lucide="arrow-left"></i></button>
+      <button class="iconbtn" id="ab-menu" aria-label="Menu"><i data-lucide="menu"></i></button>
+      <div class="ab-title left" id="ab-title">SBS Green Seeds</div>
+      <button class="iconbtn" aria-label="Notificações" data-go="dashboard"><i data-lucide="bell"></i></button>
+    </header>
+
+    <!-- screen content -->
+    <main class="screen" id="screen"></main>
+
+    <!-- bottom nav -->
+    <nav class="bottomnav">
+      <button data-tab="home" class="active"><i data-lucide="house"></i><span>Home</span></button>
+      <button data-tab="dashboard"><i data-lucide="layout-dashboard"></i><span>Painel</span></button>
+      <button data-tab="precos"><i data-lucide="tags"></i><span>Preços</span></button>
+      <button data-tab="menu"><i data-lucide="menu"></i><span>Menu</span></button>
+    </nav>
+
+    <!-- drawer -->
+    <aside class="drawer" id="drawer">
+      <div class="drawer-head">
+        <div class="dh-logo"><span class="leaf"><i data-lucide="sprout"></i></span> SBS Green Seeds</div>
+        <div class="dh-user">
+          <div class="avatar">RA</div>
+          <div><div class="dh-name">Ricardo Alves</div><div class="dh-role">Representante</div></div>
+        </div>
+      </div>
+      <div class="drawer-list"></div>
+      <div class="drawer-foot">Portal do Vendedor · v1.0</div>
+    </aside>
+    <div class="scrim" id="scrim"></div>
+
+    <!-- install banner -->
+    <div class="install-bar" id="installbar">
+      <span class="ib-ic"><i data-lucide="download"></i></span>
+      <div class="ib-info">
+        <div class="ib-t">Instalar o Portal</div>
+        <div class="ib-s">Acesso rápido e uso offline em campo</div>
+      </div>
+      <button class="ib-go">Instalar</button>
+      <button class="ib-x" aria-label="Dispensar"><i data-lucide="x"></i></button>
+    </div>
+
+    <!-- toast -->
+    <div class="toast" id="toast"></div>
+  </div>
+
+  <!-- icons (self-hosted) -->
+  <script src="assets/vendor/lucide.min.js"></script>
+
+  <!-- app -->
+  <script src="assets/js/theme.js"></script>
+  <script src="assets/js/data.js"></script>
+  <script src="assets/js/screens.js"></script>
+  <script src="assets/js/screens2.js"></script>
+  <script src="assets/js/app.js"></script>
+  <script src="assets/js/pwa.js"></script>
+</body>
+</html>

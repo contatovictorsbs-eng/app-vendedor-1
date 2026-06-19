@@ -1,0 +1,19 @@
+{
+  "name": "SBS Green Seeds · Portal do Vendedor",
+  "short_name": "Portal SBS",
+  "description": "Portal mobile da força de vendas SBS Green Seeds: política comercial, crédito, comissão, preços, campanhas, cargas e mais.",
+  "lang": "pt-BR",
+  "dir": "ltr",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#174D2F",
+  "theme_color": "#174D2F",
+  "categories": ["business", "productivity"],
+  "icons": [
+    { "src": "icons/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "icons/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "icons/icon-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}
